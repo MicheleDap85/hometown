@@ -1,0 +1,79 @@
+#hero {
+    background-image: url("hero.webp");
+    background-repeat: no-repeat;   
+    background-size: cover;         
+    background-position: center;
+    height: 500px;
+    width: 100%;
+    display: flex;                 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;   
+    text-align: center;
+    color: beige;
+    text-shadow: black 0px 0px 10px;
+}
+
+#attraction{
+    padding-top: 10px;
+    background: linear-gradient(#C6C6C6, #AEB0B6, #919DA5, #738A90, #587877, #43655A);
+    text-align: center;
+    text-shadow: white 0px 0px 1px;
+}
+
+.card{
+    margin-top: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.pic{
+    height: 100px;
+    width: 100px;
+    border: white solid 5px;
+    border-radius: 50%;
+}
+
+.size{
+    width: 300px;
+}
+
+#anfiteatro:hover {
+    content: url("anfiteatro2.jpg");
+}
+
+#san-francesco:hover {
+    content: url("san-francesco-2.jpg");
+}
+
+#castello:hover {
+    content: url("castello2.jpg");
+}
+
+#ultimo{
+    background: linear-gradient(#43655A, #587877, #738A90, #919DA5, #AEB0B6, #C6C6C6);
+}
+
+#peppe{
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    border: black solid 10px;
+    width: 600px;
+    background-color: antiquewhite;
+}
+
+#peppe-card{
+    display: flex;
+    flex-direction: column;
+}
+
+#peppe-pic{
+    height: 250px;
+    width: 250px;
+}
+
+#peppe-pic:hover {
+    content: url("giphy.gif");
+}
